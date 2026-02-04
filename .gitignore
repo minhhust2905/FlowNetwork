@@ -1,0 +1,40 @@
+# Node/Electron/React/TypeScript
+node_modules/
+dist/
+build/
+out/
+.cache/
+*.log
+*.tmp
+*.tsbuildinfo
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+coverage/
+*.swp
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+# Electron
+*.asar
+# OS
+Thumbs.db
+Desktop.ini
+# Misc
+*.bak
+*.orig
+*.rej
+# VSCode
+.history/
+# Mac
+.AppleDouble
+.LSOverride
+# Windows
+$RECYCLE.BIN/
+# Test
+__tests__/
+__mocks__/
